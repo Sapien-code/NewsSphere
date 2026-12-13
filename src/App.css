@@ -434,3 +434,17 @@ footer {
     margin-right: 16px;
   }
 }
+
+
+.read-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.read-link:hover {
+  text-decoration: underline;
+}
